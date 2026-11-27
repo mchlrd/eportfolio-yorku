@@ -30,7 +30,7 @@ the real line count.
 | `index.html` | Index — purpose, hyperlinked contents, status, competencies |
 | `about.html` | **A** — About Me (biography, program, goals, languages, interests) |
 | `career.html` | **B** — Education, courses, all experience, skills, résumé |
-| `goals.html` | **C** — Three career goals, each gathering evidence in portfolios |
+| `goals.html` | **C** — Three career goals, SMART goals with progress, EQ reflection, My Vision as an Engineer |
 | `reflections.html` | **D** — Reflections framework and the index of all twelve |
 | `projects.html` | **E** — Nine competency-tagged artifacts with full reflections |
 | `assets/style.css` | The whole design system (tokens, grid, editor chrome, print) |
@@ -87,6 +87,7 @@ third-party images are not published without permission.
 
 ## Outstanding
 
-Section E is the only one still filling: academic course projects are added as each course
-completes. Everything else — About, Career and résumé, Goals and portfolios, the twelve
-reflections — is written and published.
+Academic course projects will be added to Section E as each course completes; everything currently
+there is placement or independent work. About, Career and résumé, Goals and portfolios (including
+*My Vision as an Engineer* and progress against the SMART goals), and the twelve reflections are
+written and published.
