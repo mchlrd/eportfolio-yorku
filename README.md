@@ -29,7 +29,7 @@ the real line count.
 | --- | --- |
 | `index.html` | Index — purpose, hyperlinked contents, status, competencies |
 | `about.html` | **A** — About Me (biography, program, goals, languages, interests) |
-| `career.html` | **B** — Education, courses, all experience, skills, résumé |
+| `career.html` | **B** — Experience, education and courses, skills, résumé |
 | `goals.html` | **C** — Three career goals, SMART goals with progress, EQ reflection, My Vision as an Engineer |
 | `reflections.html` | **D** — Reflections framework and the index of all twelve |
 | `projects.html` | **E** — Nine competency-tagged artifacts with full reflections |
