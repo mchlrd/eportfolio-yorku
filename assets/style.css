@@ -15,10 +15,11 @@
   --fg:        #f8f9e8;  /* primary   */
   --fg-2:      #adc9bc;  /* secondary */
   --fg-3:      #839e9a;  /* body/muted*/
-  --gutter:    #4a585c;  /* line numbers */
+  --gutter:    #4a585c;  /* line numbers (decorative) */
+  --fg-dim:    #75908c;  /* de-emphasised text — 4.7:1 on --bg, AA */
   --line:      #2b3337;  /* dividers */
   --chip-bg:   #232a2e;
-  --chip-fg:   #6f8788;
+  --chip-fg:   #7f9b97;  /* 4.9:1 on --chip-bg, AA */
   --link:      #f3c0e5;  /* pink */
   --hl:        #cbe3b3;  /* active-item highlight */
   --warn:      #e8c07d;
@@ -191,7 +192,7 @@ img { max-width: 100%; display: block; }
 .doc .t-title  { color: var(--fg); }      /* brightest — page titles, names */
 .doc .t-lead   { color: var(--fg-2); }    /* sage — section headings, labels */
 .doc .t-body   { color: var(--fg-3); }    /* body copy */
-.doc .t-dim    { color: var(--gutter); }  /* de-emphasised */
+.doc .t-dim    { color: var(--fg-dim); }  /* de-emphasised, still AA */
 .doc .t-link   { color: var(--link); }
 .doc .t-hl     { color: var(--hl); }
 .doc .t-warn   { color: var(--warn); }
@@ -233,6 +234,8 @@ img { max-width: 100%; display: block; }
 
 /* bullet list with a hanging indent */
 .bul li { display: grid; grid-template-columns: 2ch minmax(0, 1fr); }
+/* one grid line between list items: better scanability, gutter stays aligned */
+.bul li + li { margin-top: var(--lh); }
 
 /* Portrait photo. Source is 570x760 (3:4, 2x for retina), so 285x380 is exactly
    15x20 characters on the 19px grid and keeps the gutter aligned. */
