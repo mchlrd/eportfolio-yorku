@@ -27,7 +27,7 @@ the real line count.
 
 | File | Section |
 | --- | --- |
-| `index.html` | Index — purpose, hyperlinked contents, status, competencies |
+| `index.html` | Index — purpose, day-one evidence, hyperlinked contents |
 | `about.html` | **A** — About Me (biography, program, goals, languages, interests) |
 | `career.html` | **B** — Experience, education and courses, skills, résumé |
 | `goals.html` | **C** — Three career goals, SMART goals with progress, EQ reflection, My Vision as an Engineer |
@@ -48,7 +48,8 @@ visitors; Vercel revalidates and does not need it.
 
 ## Accessibility and resilience
 
-- **Works without JavaScript.** Reflections use native `<details>`, navigation is a list of real
+- **Works without JavaScript.** Reflections use native `<details>` (open by default, collapsible),
+  navigation is a list of real
   links, and every page reads top to bottom. The script only adds chrome.
 - Semantic landmarks (`header`, `aside`, `main`, `footer`), a skip link, and `aria-expanded` on
   every disclosure.
@@ -82,7 +83,8 @@ Zero-configuration static hosting (Vercel, GitHub Pages, Netlify):
 
 This site is intentionally public-facing. It excludes a phone number, home address, personal dates,
 and any classification or handling markings from placement work. Sensitive placement material is
-described by its nature rather than by naming specific systems, clients, or datasets. Group work and
+described at the level of duties and tools: client identities, network addresses, hostnames, incident
+ detail and datasets are withheld. Group work and
 third-party images are not published without permission.
 
 ## Outstanding
