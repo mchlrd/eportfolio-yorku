@@ -251,6 +251,18 @@ img { max-width: 100%; display: block; }
 .photo:hover { filter: none; border-color: var(--hl); }
 .photo-caption { color: var(--gutter); }
 
+/* "Why me" video — 16:9 at source (1920x1080), capped to the text column and
+   scaled down on narrow screens. Black background matches the player. */
+.video {
+  display: block;
+  width: 100%;
+  max-width: 676px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border: 1px solid var(--line);
+}
+
 /* inline code */
 .doc code { background: var(--chip-bg); color: var(--fg-2); padding: 0 4px; }
 

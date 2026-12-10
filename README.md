@@ -36,6 +36,7 @@ the real line count.
 | `assets/style.css` | The whole design system (tokens, grid, editor chrome, print) |
 | `assets/main.js` | Editor chrome: tree, gutter, particle field, keyboard nav |
 | `assets/photo.jpg` | Portrait, 570×760 (2× for the 285×380 display box) |
+| `assets/why-me.mp4` | "Why me" introduction video, 1:54, played from Section A |
 | `resume.pdf` | Current résumé, linked from Section B |
 
 ## Editing the shared assets
